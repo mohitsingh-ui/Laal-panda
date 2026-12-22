@@ -190,7 +190,7 @@ toggleSv($('.sv'), true);
     mask = mk('path', { d, fill: 'none', stroke: '#fff', 'stroke-width': sw, 'stroke-linecap': 'round' }, mm); len = mask.getTotalLength(); mask.style.strokeDasharray = len;
     const g = mk('g', { mask: 'url(#tm)' }, svg);
     path = mk('path', { d, fill: 'none', stroke: '#A00000', 'stroke-width': sw }, g);
-    mk('path', { d, fill: 'none', stroke: '#FF7A59', 'stroke-width': sw, 'stroke-dasharray': `${sw * .5} ${sw * 1.15}` }, g);
+    mk('path', { d, fill: 'none', stroke: '#FFB627', 'stroke-width': sw, 'stroke-dasharray': `${sw * .5} ${sw * 1.15}` }, g);
     tip = mk('circle', { r: sw / 2, fill: '#3A0505' }, svg); grow(t ? t.progress : 1);
   };
   build(); document.fonts && document.fonts.ready.then(build);
@@ -204,15 +204,26 @@ const menu = $('#menu'), mb = $('.menu-b');
 const setMenu = o => { menu.hidden = !o; mb.textContent = o ? 'Close' : 'Menu'; mb.setAttribute('aria-expanded', o); lenis && (o ? lenis.stop() : lenis.start()); document.body.style.overflow = o ? 'hidden' : ''; };
 mb.onclick = () => setMenu(menu.hidden);
 addEventListener('keydown', e => { if (e.key === 'Escape' && !menu.hidden) { setMenu(false); mb.focus(); } });
-let ly = 0; const nav = $('#nav'), dock = $('.dock');
-addEventListener('scroll', () => { const y = scrollY; if (Math.abs(y - ly) > 8) { nav.classList.toggle('up', y > ly && y > 300 && menu.hidden); ly = y; } }, { passive: true });
-const hide = { hero: true, form: false }, dockIO = k => new IntersectionObserver(e => { hide[k] = e[0].isIntersecting; dock.classList.toggle('off', hide.hero || hide.form); });
-dockIO('hero').observe($('.hero .acts')); dockIO('form').observe($('#contact'));
+let ly = 0; const nav = $('#nav');
+const side = $('.side'), sideState = () => { side.classList.toggle('top', scrollY < innerHeight * .5); }; sideState();
+addEventListener('scroll', () => { const y = scrollY; sideState(); if (Math.abs(y - ly) > 8) { nav.classList.toggle('up', y > ly && y > 300 && menu.hidden); ly = y; } }, { passive: true });
 const links = $$('.nav nav a');
 { const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) links.forEach(a => a.classList.toggle('on', a.hash === '#' + e.target.id)); }), { rootMargin: '-45% 0px -50%' }); links.forEach(a => io.observe($(a.hash))); }
 
+/* ---------- packages: filter, and cards lean towards the pointer ---------- */
+$$('.flt button').forEach((b, i, all) => { b.onclick = () => {
+  all.forEach(x => x.setAttribute('aria-pressed', x === b));
+  const show = $$('.pk').filter(c => { c.hidden = !(b.dataset.f === 'all' || c.dataset.g === b.dataset.f || c.dataset.g === 'all'); return !c.hidden; });
+  if (motion) G.fromTo(show, { scale: .9, rotation: i => i % 2 ? 2 : -2 }, { scale: 1, rotation: 0, duration: .5, ease: 'back.out(2)', stagger: .04, clearProps: 'transform' });
+  ST && ST.refresh();
+}; });
+if (motion && matchMedia('(hover:hover)').matches) $$('.pk').forEach(c => { const a = $('article', c);
+  c.addEventListener('pointermove', e => { const r = c.getBoundingClientRect(); a.style.transform = `rotateX(${((e.clientY - r.top) / r.height - .5) * -7}deg) rotateY(${((e.clientX - r.left) / r.width - .5) * 9}deg)`; });
+  c.addEventListener('pointerleave', () => { a.style.transform = ''; }); });
+
 /* ---------- forms ---------- */
 const LP = window.LP, fE = $('#f-enquiry'), fC = $('#f-call'), tabs = { enquiry: $('#t-enquiry'), call: $('#t-call') };
+const pack = {};
 const label = k => $(`#f-enquiry .chip input[value=${k}]`).nextElementSibling.textContent;
 const who = ks => ks.length && ks.every(k => LP.tanakHandles.includes(k)) ? LP.tanak : LP.mohit;
 const tab = n => { for (const k in tabs) { const on = k === n; tabs[k].setAttribute('aria-selected', on); tabs[k].tabIndex = on ? 0 : -1; } fE.hidden = n !== 'enquiry'; fC.hidden = n !== 'call'; ST && ST.refresh(); };
@@ -221,7 +232,7 @@ const picked = () => $$('.chips input:checked', fE).map(i => i.value);
 const keep = {};
 const syncBudgets = () => {
   const box = $('#budgets'); $$('select', box).forEach(s => keep[s.name] = s.value); const ks = picked();
-  box.innerHTML = ks.map(k => `<label>${label(k)}<select name="${k}">${LP.budgets[k].map(b => `<option${(keep[k] || 'Not sure yet') === b ? ' selected' : ''}>${b}</option>`).join('')}</select></label>`).join('');
+  box.innerHTML = ks.map(k => `<label>${label(k)}<select name="${k}">${[...(pack[k] ? [pack[k]] : []), ...LP.budgets[k]].map(b => `<option${(keep[k] || 'Not sure yet') === b ? ' selected' : ''}>${b}</option>`).join('')}</select></label>`).join('');
   $('.budgets').hidden = !ks.length; $('.who', fE).textContent = who(ks).name; if (ks.length) $('[data-for=service]', fE).textContent = '';
 };
 $('.chips', fE).addEventListener('change', syncBudgets);
@@ -229,7 +240,7 @@ const pick = k => { const i = $(`.chips input[value=${k}]`, fE); i.checked = tru
 document.addEventListener('click', e => {
   const a = e.target.closest('a[href^="#"]'); if (!a || a.classList.contains('skip')) return; const t = $(a.hash || '#top'); if (!t) return;
   e.preventDefault(); if (!menu.hidden) setMenu(false);
-  const d = a.dataset; if (d.quote) { tab('enquiry'); pick(d.quote); } if (d.call) { tab('call'); fC.service.value = d.call; callWho(); } if (d.tab) tab(d.tab);
+  const d = a.dataset; if (d.quote) { tab('enquiry'); pick(d.quote); } if (d.pack) { tab('enquiry'); pack[d.pack] = `${d.name} package, ${d.amt}`; pick(d.pack); $(`#budgets select[name=${d.pack}]`).value = pack[d.pack]; } if (d.call) { tab('call'); fC.service.value = d.call; callWho(); } if (d.tab) tab(d.tab);
   goTo(t); if (a.hash !== '#top') history.replaceState(null, '', a.hash);
 });
 /* days: the next ten working days, India time */
@@ -260,6 +271,15 @@ const send = async (form, via, title, lines, to) => {
   if (via === 'wa') { const u = `https://wa.me/${to.whatsapp}?text=${encodeURIComponent(text)}`; open(u, '_blank', 'noopener'); note.textContent = `WhatsApp is opening in a new tab. Press send there and it reaches ${to.name}.`; }
   else { location.href = `mailto:${to.email}?cc=${other.email}&subject=${encodeURIComponent(title)}&body=${encodeURIComponent(text)}`; note.textContent = `Your email app is opening. If it does not, write to ${to.email}.`; }
 };
+/* ---------- WhatsApp popup: opens by itself once per visit ---------- */
+{
+  const pop = $('#pop'), fab = $('.fab.wa'); let seen = false; try { seen = sessionStorage.getItem('lp-pop'); } catch {}
+  const show = o => { pop.hidden = !o; fab.setAttribute('aria-expanded', o); if (o) try { sessionStorage.setItem('lp-pop', 1); } catch {} };
+  fab.onclick = () => show(pop.hidden); $('.x', pop).onclick = () => { show(false); fab.focus(); };
+  $$('[data-w]', pop).forEach(b => { b.onclick = () => { const k = b.dataset.w, to = who(k ? [k] : []); open(`https://wa.me/${to.whatsapp}?text=${encodeURIComponent(`Hi Laal Panda, I need help with ${k ? b.textContent.toLowerCase() : 'something'}.`)}`, '_blank', 'noopener'); show(false); }; });
+  addEventListener('keydown', e => { if (e.key === 'Escape' && !pop.hidden) show(false); });
+  if (!seen) setTimeout(() => { const f = document.activeElement; if (menu.hidden && !(f && f.matches('input,select,textarea'))) show(true); }, 9000);
+}
 const via = e => (e.submitter && e.submitter.dataset.via) || 'wa';
 fE.addEventListener('submit', e => { e.preventDefault(); if (!check(fE)) return; const ks = picked(), v = n => fE.elements[n].value.trim();
   send(fE, via(e), 'New enquiry for Laal Panda', [['Services and budget', ks.map(k => `\n- ${label(k)}: ${fE.elements[k].value}`).join('')], ['When', v('when')], ['Name', v('name')], ['Business', v('business')], ['Phone', v('phone')], ['Email', v('email')], ['About the work', v('msg')]], who(ks)); });
