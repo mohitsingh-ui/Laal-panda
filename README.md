@@ -14,6 +14,10 @@ Live: https://mohitsingh-ui.github.io/Laal-panda/
 | Animations | `js/main.js` |
 | Pictures | `assets/work/` (replace a file, keep its name) |
 
+After changing a `.css` or `.js` file, raise the `?v=2` number next to its name in `index.html`, so returning visitors get the new version.
+
+Package names and prices are in `index.html`, in the section with `id="packages"`.
+
 ## Enquiries
 
 The forms open WhatsApp or email with the details filled in. To receive them without that step, create a form on a service such as Formspree and paste its URL into `formEndpoint` in `js/config.js`.
