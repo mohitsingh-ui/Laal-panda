@@ -1,0 +1,1895 @@
+{
+ "v": 1,
+ "site": {
+  "name": "Laal Panda",
+  "title": "Laal Panda | Social media, design, video, websites and apps",
+  "desc": "Laal Panda is a two-person studio in Delhi NCR for social media, marketing, design, video, websites, online stores and apps.",
+  "url": "https://mohitsingh-ui.github.io/Laal-panda/",
+  "favicon": "assets/brand/favicon.svg",
+  "share": "assets/brand/share.jpg"
+ },
+ "theme": {
+  "red": "#A00000",
+  "fur": "#3A0505",
+  "white": "#FFFFFF",
+  "blush": "#FFE8E2",
+  "sun": "#FFB627",
+  "leaf": "#7FE0B0",
+  "sky": "#8CC8FF",
+  "pink": "#FF9EBB",
+  "lilac": "#C9A9FF",
+  "disp": "Baloo 2",
+  "body": "Anek Latin",
+  "hscale": 100,
+  "pscale": 100,
+  "radius": 100,
+  "btn": "pill",
+  "ears": true
+ },
+ "anim": {
+  "on": true,
+  "speed": 100,
+  "intro": "drop",
+  "eyes": true,
+  "blink": true,
+  "zoom": true,
+  "zoomLen": 170,
+  "smooth": true,
+  "headings": true,
+  "burst": true,
+  "socialLen": 420,
+  "deck": true,
+  "sideways": true,
+  "deal": true,
+  "ringAuto": 0,
+  "earsPeek": true,
+  "tilt": true,
+  "tail": true,
+  "ambient": "none"
+ },
+ "people": [
+  {
+   "id": "mohit",
+   "name": "Mohit",
+   "phone": "+91 99807 21455",
+   "whatsapp": "919980721455",
+   "email": "mohitsingh7341@gmail.com"
+  },
+  {
+   "id": "tanak",
+   "name": "Tanak",
+   "phone": "+91 88994 01445",
+   "whatsapp": "918899401445",
+   "email": "tanakkour@gmail.com"
+  }
+ ],
+ "services": [
+  {
+   "id": "social",
+   "name": "Social media handling",
+   "person": "tanak",
+   "budgets": "Under ₹15,000 a month\n₹15,000 to ₹30,000 a month\n₹30,000 to ₹60,000 a month\nAbove ₹60,000 a month\nNot sure yet"
+  },
+  {
+   "id": "marketing",
+   "name": "Marketing and campaigns",
+   "person": "tanak",
+   "budgets": "Under ₹25,000\n₹25,000 to ₹50,000\n₹50,000 to ₹1 lakh\nAbove ₹1 lakh\nNot sure yet"
+  },
+  {
+   "id": "graphic",
+   "name": "Graphic design and branding",
+   "person": "mohit",
+   "budgets": "Under ₹5,000\n₹5,000 to ₹15,000\n₹15,000 to ₹40,000\nAbove ₹40,000\nNot sure yet"
+  },
+  {
+   "id": "video",
+   "name": "Video editing and reels",
+   "person": "tanak",
+   "budgets": "Under ₹5,000\n₹5,000 to ₹15,000\n₹15,000 to ₹50,000\nAbove ₹50,000\nNot sure yet"
+  },
+  {
+   "id": "web",
+   "name": "Web designing",
+   "person": "mohit",
+   "budgets": "Under ₹15,000\n₹15,000 to ₹40,000\n₹40,000 to ₹1 lakh\nAbove ₹1 lakh\nNot sure yet"
+  },
+  {
+   "id": "uiux",
+   "name": "UI and UX design",
+   "person": "mohit",
+   "budgets": "Under ₹20,000\n₹20,000 to ₹50,000\n₹50,000 to ₹1.5 lakh\nAbove ₹1.5 lakh\nNot sure yet"
+  },
+  {
+   "id": "dev",
+   "name": "Web development, end to end",
+   "person": "mohit",
+   "budgets": "Under ₹25,000\n₹25,000 to ₹75,000\n₹75,000 to ₹2 lakh\nAbove ₹2 lakh\nNot sure yet"
+  },
+  {
+   "id": "ecom",
+   "name": "E-commerce store handling",
+   "person": "mohit",
+   "budgets": "Under ₹30,000\n₹30,000 to ₹75,000\n₹75,000 to ₹2 lakh\nAbove ₹2 lakh\nNot sure yet"
+  },
+  {
+   "id": "app",
+   "name": "App development",
+   "person": "mohit",
+   "budgets": "Under ₹1 lakh\n₹1 lakh to ₹3 lakh\n₹3 lakh to ₹8 lakh\nAbove ₹8 lakh\nNot sure yet"
+  }
+ ],
+ "bar": {
+  "on": false,
+  "text": "New: website and three months of posts at one price.",
+  "btn": {
+   "label": "See packages",
+   "a": {
+    "t": "section",
+    "to": "packages"
+   }
+  },
+  "bg": "sun",
+  "color": "fur"
+ },
+ "nav": {
+  "logo": "",
+  "links": [
+   {
+    "id": "n108",
+    "label": "Social",
+    "a": {
+     "t": "section",
+     "to": "social"
+    }
+   },
+   {
+    "id": "n109",
+    "label": "Websites",
+    "a": {
+     "t": "section",
+     "to": "websites"
+    }
+   },
+   {
+    "id": "n110",
+    "label": "Apps",
+    "a": {
+     "t": "section",
+     "to": "apps"
+    }
+   },
+   {
+    "id": "n111",
+    "label": "Design",
+    "a": {
+     "t": "section",
+     "to": "design"
+    }
+   },
+   {
+    "id": "n112",
+    "label": "Video",
+    "a": {
+     "t": "section",
+     "to": "video"
+    }
+   },
+   {
+    "id": "n113",
+    "label": "Packages",
+    "a": {
+     "t": "section",
+     "to": "packages"
+    }
+   },
+   {
+    "id": "n114",
+    "label": "Services",
+    "a": {
+     "t": "section",
+     "to": "services"
+    }
+   },
+   {
+    "id": "n115",
+    "label": "About",
+    "a": {
+     "t": "section",
+     "to": "about"
+    }
+   },
+   {
+    "id": "n116",
+    "label": "FAQ",
+    "a": {
+     "t": "section",
+     "to": "faq"
+    }
+   }
+  ],
+  "cta": {
+   "label": "Start a project",
+   "a": {
+    "t": "enquiry"
+   }
+  },
+  "extra": {
+   "label": "Book a call",
+   "a": {
+    "t": "call"
+   }
+  }
+ },
+ "sections": [
+  {
+   "id": "top",
+   "type": "hero",
+   "name": "Opening",
+   "media": "logo",
+   "title": "Social media, websites and apps, made by the two people you talk to.",
+   "btn1": {
+    "label": "Start a project",
+    "a": {
+     "t": "enquiry"
+    }
+   },
+   "btn2": {
+    "label": "Book a call",
+    "a": {
+     "t": "call"
+    }
+   },
+   "bg": "white"
+  },
+  {
+   "id": "social",
+   "type": "social",
+   "name": "Social media",
+   "title": "Social media, handled.",
+   "bg": "fur",
+   "color": "white",
+   "chanTitle": "Channels we have made work for",
+   "steps": [
+    {
+     "id": "i1",
+     "title": "Plan the month",
+     "text": "Who you want to reach, what you will say, and which day each post goes out."
+    },
+    {
+     "id": "i2",
+     "title": "Make the posts",
+     "text": "Static posts, carousels, reels and captions, all in one brand voice."
+    },
+    {
+     "id": "i3",
+     "title": "Publish on time",
+     "text": "We run the calendar, the uploads and the festive pushes. You approve first."
+    },
+    {
+     "id": "i4",
+     "title": "Read the numbers",
+     "text": "A report on what worked. Next month’s plan is built from it."
+    }
+   ],
+   "posts": [
+    {
+     "id": "i5",
+     "name": "Daadis",
+     "caption": "Indian sweets, on Instagram",
+     "image": "assets/work/daadis-reel.webp",
+     "url": "https://www.instagram.com/daadis.in"
+    },
+    {
+     "id": "i6",
+     "name": "Vardhman Jewels",
+     "caption": "Showroom invite for a jeweller",
+     "image": "assets/work/vardhman.webp",
+     "url": "https://www.instagram.com/vardhmanjewels1985/"
+    },
+    {
+     "id": "i7",
+     "name": "Rosier Foods",
+     "caption": "Build-your-own-box launch",
+     "image": "assets/work/camp-9.webp",
+     "url": "https://www.rosierfoods.com/"
+    },
+    {
+     "id": "i8",
+     "name": "Kultivated Karats",
+     "caption": "Jewellery reel layout",
+     "image": "assets/work/karats.webp",
+     "url": "https://www.instagram.com/kultivatedkarats"
+    },
+    {
+     "id": "i9",
+     "name": "Arohance",
+     "caption": "Model portfolio edit",
+     "image": "assets/work/arohance.webp",
+     "url": "https://www.instagram.com/arohance/"
+    },
+    {
+     "id": "i10",
+     "name": "Stories by Arohance",
+     "caption": "Brand story series",
+     "image": "assets/work/stories.webp",
+     "url": "https://www.instagram.com/storiesbyarohance/"
+    }
+   ],
+   "burst": [
+    {
+     "id": "i11",
+     "image": "assets/work/vardhman.webp"
+    },
+    {
+     "id": "i12",
+     "image": "assets/work/film-2.webp"
+    },
+    {
+     "id": "i13",
+     "image": "assets/work/camp-7.webp"
+    },
+    {
+     "id": "i14",
+     "image": "assets/work/karats.webp"
+    },
+    {
+     "id": "i15",
+     "image": "assets/work/daadis-reel.webp"
+    },
+    {
+     "id": "i16",
+     "image": "assets/work/camp-9.webp"
+    },
+    {
+     "id": "i17",
+     "image": "assets/work/adrija.webp"
+    },
+    {
+     "id": "i18",
+     "image": "assets/work/film-4.webp"
+    },
+    {
+     "id": "i19",
+     "image": "assets/work/camp-5.webp"
+    },
+    {
+     "id": "i20",
+     "image": "assets/work/stories.webp"
+    },
+    {
+     "id": "i21",
+     "image": "assets/work/verbattle.webp"
+    },
+    {
+     "id": "i22",
+     "image": "assets/work/pack-5.webp"
+    }
+   ]
+  },
+  {
+   "id": "campaigns",
+   "type": "ledger",
+   "name": "Campaigns",
+   "title": "Campaigns we have worked on",
+   "bg": "fur",
+   "color": "white",
+   "items": [
+    {
+     "id": "i23",
+     "name": "afters.co",
+     "tag": "Events",
+     "text": "Marketing Head. Pre-launch buzz, ticketing push, live coverage and event films.",
+     "date": "2026",
+     "url": ""
+    },
+    {
+     "id": "i24",
+     "name": "Rosier Foods",
+     "tag": "Food",
+     "text": "Social media and design. Monthly strategy, reels, launch and seasonal campaigns.",
+     "date": "2025–26",
+     "url": ""
+    },
+    {
+     "id": "i25",
+     "name": "Yoursocialbee",
+     "tag": "Agency",
+     "text": "Creative strategy across client accounts, each with its own voice.",
+     "date": "2025",
+     "url": ""
+    },
+    {
+     "id": "i26",
+     "name": "Tarrzenoor and La Clair Studios",
+     "tag": "Agency",
+     "text": "Client campaigns, analytics and competitor research.",
+     "date": "2025",
+     "url": ""
+    },
+    {
+     "id": "i27",
+     "name": "Northern Valley MUN",
+     "tag": "Student events",
+     "text": "Design and promotion, from announcement to registration.",
+     "date": "2024",
+     "url": "https://nvmun.odoo.com"
+    },
+    {
+     "id": "i28",
+     "name": "KOIOSMUN and Lumoria MUN",
+     "tag": "Student events",
+     "text": "One brand voice and campaign look for each conference.",
+     "date": "2024–25",
+     "url": ""
+    },
+    {
+     "id": "i29",
+     "name": "SECTION 2.0, Jammu",
+     "tag": "Live event",
+     "text": "Pre-event buzz with interactive posts and reels.",
+     "date": "2024",
+     "url": ""
+    },
+    {
+     "id": "i30",
+     "name": "Xpert Opinion Classes",
+     "tag": "Education",
+     "text": "Weekly content and student engagement posts.",
+     "date": "2024–25",
+     "url": ""
+    },
+    {
+     "id": "i31",
+     "name": "Arogya Seva, New York",
+     "tag": "Non-profit",
+     "text": "Volunteer design for global health outreach.",
+     "date": "2024–25",
+     "url": ""
+    }
+   ],
+   "btn": {
+    "label": "Plan my social media",
+    "a": {
+     "t": "enquiry",
+     "service": "social"
+    },
+    "look": "white"
+   }
+  },
+  {
+   "id": "websites",
+   "type": "deck",
+   "name": "Websites",
+   "title": "Websites you can open right now",
+   "lead": "Every one of these is live. Tap through and test us.",
+   "items": [
+    {
+     "id": "i32",
+     "title": "Frendo E-Scooty",
+     "text": "An electric scooter showroom in English and Hindi. 27 models, a savings calculator and a WhatsApp enquiry form.",
+     "role": "Design and build",
+     "image": "assets/work/frendo-page.webp",
+     "mobile": "assets/work/frendo-mobile.webp",
+     "domain": "mohisingh25.github.io/Frendo",
+     "color": "leaf",
+     "text2": "fur",
+     "btn": {
+      "label": "Visit the site",
+      "a": {
+       "t": "link",
+       "url": "https://mohisingh25.github.io/Frendo/"
+      }
+     }
+    },
+    {
+     "id": "i33",
+     "title": "Duratim Ply",
+     "text": "A plywood brand site. Drag the slider and the sheet flattens in front of you.",
+     "role": "Design and front end",
+     "image": "assets/work/duratim-page.webp",
+     "mobile": "assets/work/duratim-mobile.webp",
+     "domain": "mohisingh25.github.io/Duratim",
+     "color": "sun",
+     "text2": "fur",
+     "btn": {
+      "label": "Visit the site",
+      "a": {
+       "t": "link",
+       "url": "https://mohisingh25.github.io/Duratim/index.html"
+      }
+     }
+    },
+    {
+     "id": "i34",
+     "title": "Daadis",
+     "text": "A legacy sweets maker, moved online with one catalogue for six product families.",
+     "role": "UI, UX and storefront",
+     "image": "assets/work/daadis.webp",
+     "mobile": "",
+     "domain": "daadis.in",
+     "color": "pink",
+     "text2": "fur",
+     "btn": {
+      "label": "Visit the site",
+      "a": {
+       "t": "link",
+       "url": "https://daadis.in/"
+      }
+     }
+    },
+    {
+     "id": "i35",
+     "title": "KVR Gaming",
+     "text": "Build a PC in ten steps, with every part checked for compatibility on the way.",
+     "role": "UX, UI and front end",
+     "image": "assets/work/kvr.webp",
+     "mobile": "",
+     "domain": "mohisingh25.github.io/KVR-Gaming",
+     "color": "lilac",
+     "text2": "fur",
+     "btn": {
+      "label": "Visit the site",
+      "a": {
+       "t": "link",
+       "url": "https://mohisingh25.github.io/KVR-Gaming/"
+      }
+     }
+    },
+    {
+     "id": "i36",
+     "title": "Cinelad",
+     "text": "A studio site that sells reels, with plans, FAQs and a colour theme switch.",
+     "role": "Design and build",
+     "image": "assets/work/cinelad.webp",
+     "mobile": "",
+     "domain": "mohitsingh-ui.github.io/Cinelad",
+     "color": "sky",
+     "text2": "fur",
+     "btn": {
+      "label": "Visit the site",
+      "a": {
+       "t": "link",
+       "url": "https://mohitsingh-ui.github.io/Cinelad/"
+      }
+     }
+    },
+    {
+     "id": "i37",
+     "title": "Rosier Foods",
+     "text": "A Shopify store that takes orders every day, designed, built and managed end to end.",
+     "role": "E-commerce, end to end",
+     "image": "assets/work/rosier.webp",
+     "mobile": "",
+     "domain": "rosierfoods.com",
+     "color": "red",
+     "text2": "white",
+     "btn": {
+      "label": "Visit the site",
+      "a": {
+       "t": "link",
+       "url": "https://www.rosierfoods.com/"
+      },
+      "look": "white"
+     }
+    }
+   ]
+  },
+  {
+   "id": "apps",
+   "type": "apps",
+   "name": "Apps",
+   "title": "Apps and the screens inside them",
+   "lead": "From a Figma flow to an app on your phone.",
+   "bg": "red",
+   "color": "white",
+   "items": [
+    {
+     "id": "i38",
+     "kind": "phones",
+     "title": "Rosier shopping app",
+     "text": "React Native, with rewards, membership and Shopify checkout",
+     "shots": [
+      {
+       "id": "i39",
+       "image": "assets/work/app-home.webp"
+      },
+      {
+       "id": "i40",
+       "image": "assets/work/app-product.webp"
+      },
+      {
+       "id": "i41",
+       "image": "assets/work/app-coins.webp"
+      },
+      {
+       "id": "i42",
+       "image": "assets/work/app-benefits-club.webp"
+      }
+     ]
+    },
+    {
+     "id": "i43",
+     "kind": "pulse",
+     "title": "RideSync",
+     "text": "Android app. Riders talk and hear the same song over one hotspot, without internet."
+    },
+    {
+     "id": "i44",
+     "kind": "image",
+     "title": "Bibox Exchange",
+     "text": "Trading dashboard, tablet and phone",
+     "image": "assets/work/bibox.webp",
+     "fit": "contain",
+     "btn": {
+      "label": "",
+      "a": {
+       "t": "none"
+      }
+     }
+    },
+    {
+     "id": "i45",
+     "kind": "image",
+     "title": "Yudu Robotics",
+     "text": "Site for robots and 3D printers.",
+     "image": "assets/work/yudu.webp",
+     "fit": "cover",
+     "btn": {
+      "label": "Open it",
+      "a": {
+       "t": "link",
+       "url": "https://www.yudurobotics.com/home"
+      }
+     }
+    },
+    {
+     "id": "i46",
+     "kind": "image",
+     "title": "Game Zone",
+     "text": "Software for a gaming lounge, Figma concept",
+     "image": "assets/work/gaming.webp",
+     "fit": "cover",
+     "btn": {
+      "label": "",
+      "a": {
+       "t": "none"
+      }
+     }
+    },
+    {
+     "id": "i47",
+     "kind": "image",
+     "title": "Caroval",
+     "text": "Fashion store, Figma concept",
+     "image": "assets/work/caroal.webp",
+     "fit": "cover",
+     "btn": {
+      "label": "",
+      "a": {
+       "t": "none"
+      }
+     }
+    },
+    {
+     "id": "i48",
+     "kind": "image",
+     "title": "Synergy",
+     "text": "Laboratory brand, Figma concept",
+     "image": "assets/work/syn.webp",
+     "fit": "cover",
+     "btn": {
+      "label": "",
+      "a": {
+       "t": "none"
+      }
+     }
+    }
+   ],
+   "btn": {
+    "label": "Get an app quote",
+    "a": {
+     "t": "enquiry",
+     "service": "app"
+    },
+    "look": "white"
+   }
+  },
+  {
+   "id": "design",
+   "type": "table",
+   "name": "Design",
+   "title": "Design you can pick up",
+   "lead": "Packaging, posters and thumbnails, straight off our desk. Drag them around.",
+   "bg": "sky",
+   "items": [
+    {
+     "id": "i49",
+     "image": "assets/work/vardhman.webp",
+     "alt": "Vardhman Jewels invite",
+     "w": 34,
+     "x": 8,
+     "y": 12,
+     "r": -6,
+     "cut": false
+    },
+    {
+     "id": "i50",
+     "image": "assets/work/karats.webp",
+     "alt": "Kultivated Karats layout",
+     "w": 30,
+     "x": 63,
+     "y": 10,
+     "r": 5,
+     "cut": false
+    },
+    {
+     "id": "i51",
+     "image": "assets/work/pack-5.webp",
+     "alt": "Protein oats pouch",
+     "w": 19,
+     "x": 43,
+     "y": 2,
+     "r": 8,
+     "cut": true
+    },
+    {
+     "id": "i52",
+     "image": "assets/work/camp-7.webp",
+     "alt": "Rakhi campaign",
+     "w": 20,
+     "x": 4,
+     "y": 52,
+     "r": 4,
+     "cut": false
+    },
+    {
+     "id": "i53",
+     "image": "assets/work/daadis-reel.webp",
+     "alt": "Daadis sweets creative",
+     "w": 30,
+     "x": 27,
+     "y": 44,
+     "r": -3,
+     "cut": false
+    },
+    {
+     "id": "i54",
+     "image": "assets/work/camp-9.webp",
+     "alt": "Build your own box campaign",
+     "w": 19,
+     "x": 80,
+     "y": 48,
+     "r": -7,
+     "cut": false
+    },
+    {
+     "id": "i55",
+     "image": "assets/work/pack-3.webp",
+     "alt": "Honey jar label",
+     "w": 17,
+     "x": 59,
+     "y": 42,
+     "r": -5,
+     "cut": true
+    },
+    {
+     "id": "i56",
+     "image": "assets/work/adrija.webp",
+     "alt": "Adrija Singh thumbnail",
+     "w": 28,
+     "x": 48,
+     "y": 70,
+     "r": 3,
+     "cut": false
+    },
+    {
+     "id": "i57",
+     "image": "assets/work/pack-4.webp",
+     "alt": "Khapli flour pouch",
+     "w": 17,
+     "x": 20,
+     "y": 76,
+     "r": -9,
+     "cut": true
+    }
+   ]
+  },
+  {
+   "id": "video",
+   "type": "ring",
+   "name": "Video",
+   "title": "Video that earns the next second",
+   "bg": "fur",
+   "color": "white",
+   "items": [
+    {
+     "id": "i58",
+     "image": "assets/work/film-1.webp",
+     "title": "Bilona process film",
+     "text": "Shot on the farm for Rosier Foods",
+     "url": "",
+     "video": ""
+    },
+    {
+     "id": "i59",
+     "image": "assets/work/adrija.webp",
+     "title": "Adrija Singh",
+     "text": "YouTube thumbnail and edit",
+     "url": "https://www.youtube.com/@adrijasinghh",
+     "video": ""
+    },
+    {
+     "id": "i60",
+     "image": "assets/work/akshay.webp",
+     "title": "Akshay FITT",
+     "text": "YouTube channel edits",
+     "url": "https://www.youtube.com/@AkshayFITT",
+     "video": ""
+    },
+    {
+     "id": "i61",
+     "image": "assets/work/film-2.webp",
+     "title": "Milking, first light",
+     "text": "Still from a brand film",
+     "url": "",
+     "video": ""
+    },
+    {
+     "id": "i62",
+     "image": "assets/work/verbattle.webp",
+     "title": "Verbattle Debates",
+     "text": "YouTube channel edits",
+     "url": "https://www.youtube.com/@verbattle",
+     "video": ""
+    },
+    {
+     "id": "i63",
+     "image": "assets/work/render-3d.webp",
+     "title": "3D vehicle",
+     "text": "Modelled and rendered in Blender",
+     "url": "",
+     "video": ""
+    },
+    {
+     "id": "i64",
+     "image": "assets/work/vardhman.webp",
+     "title": "Vardhman Jewels",
+     "text": "Showroom promo",
+     "url": "https://www.instagram.com/vardhmanjewels1985/",
+     "video": ""
+    },
+    {
+     "id": "i65",
+     "image": "assets/work/film-3.webp",
+     "title": "Slow heat",
+     "text": "Still from a brand film",
+     "url": "",
+     "video": ""
+    },
+    {
+     "id": "i66",
+     "image": "assets/work/stories.webp",
+     "title": "Stories by Arohance",
+     "text": "Brand story series",
+     "url": "https://www.instagram.com/storiesbyarohance/",
+     "video": ""
+    },
+    {
+     "id": "i67",
+     "image": "assets/work/film-4.webp",
+     "title": "Curd to butter",
+     "text": "Still from a brand film",
+     "url": "",
+     "video": ""
+    }
+   ]
+  },
+  {
+   "id": "packages",
+   "type": "packs",
+   "name": "Packages",
+   "title": "Pick a package, book it now",
+   "lead": "Honest starting prices. Yours changes only if you ask for more.",
+   "allLabel": "All",
+   "cols": 3,
+   "cats": [
+    {
+     "id": "social",
+     "label": "Social media"
+    },
+    {
+     "id": "video",
+     "label": "Video and shoots"
+    },
+    {
+     "id": "design",
+     "label": "Design"
+    },
+    {
+     "id": "web",
+     "label": "Websites"
+    },
+    {
+     "id": "app",
+     "label": "Apps"
+    }
+   ],
+   "book": {
+    "label": "Book this package",
+    "a": {
+     "t": "enquiry"
+    }
+   },
+   "items": [
+    {
+     "id": "i68",
+     "title": "Coded portfolio",
+     "badge": "",
+     "image": "",
+     "priceLabel": "Starting at",
+     "price": "₹4,999",
+     "old": "",
+     "unit": "",
+     "features": "One page, coded for you, not a template\nYour colours, words and photos\nLooks right on every phone\nPut live on a link you can share",
+     "whyLabel": "Why this price?",
+     "why": "It is a single page, so it is quick to build and easy to price low.",
+     "cat": "web",
+     "service": "web",
+     "color": "leaf",
+     "text2": "fur",
+     "btn2": {
+      "label": "Book a call first",
+      "a": {
+       "t": "call",
+       "service": "web"
+      }
+     }
+    },
+    {
+     "id": "i69",
+     "title": "Social media handling",
+     "badge": "",
+     "image": "",
+     "priceLabel": "Starting at",
+     "price": "₹4,999",
+     "old": "",
+     "unit": "a month",
+     "features": "8 designed posts with captions\n2 edited reels\nMonthly calendar for your approval\nA simple report at month end",
+     "whyLabel": "Why this price?",
+     "why": "Works out to about ₹500 for each post or reel, planning included.",
+     "cat": "social",
+     "service": "social",
+     "color": "pink",
+     "text2": "fur",
+     "btn2": {
+      "label": "Book a call first",
+      "a": {
+       "t": "call",
+       "service": "social"
+      }
+     }
+    },
+    {
+     "id": "i70",
+     "title": "Social media growth",
+     "badge": "",
+     "image": "",
+     "priceLabel": "Starting at",
+     "price": "₹12,999",
+     "old": "",
+     "unit": "a month",
+     "features": "16 posts and 6 reels\nStories through the week\nMeta ads set up and checked\nCompetitor watch and report",
+     "whyLabel": "Why this price?",
+     "why": "More reels and ad work, so more hours every week. Ad spend is separate.",
+     "cat": "social",
+     "service": "social",
+     "color": "pink",
+     "text2": "fur",
+     "btn2": {
+      "label": "Book a call first",
+      "a": {
+       "t": "call",
+       "service": "social"
+      }
+     }
+    },
+    {
+     "id": "i71",
+     "title": "Reel editing",
+     "badge": "",
+     "image": "",
+     "priceLabel": "Starting at",
+     "price": "₹999",
+     "old": "",
+     "unit": "a reel",
+     "features": "Up to 60 seconds\nCuts, captions, music and sound\nCover image included\n2 rounds of changes",
+     "whyLabel": "Why this price?",
+     "why": "You send the footage, so you only pay for the edit.",
+     "cat": "video",
+     "service": "video",
+     "color": "sun",
+     "text2": "fur",
+     "btn2": {
+      "label": "Book a call first",
+      "a": {
+       "t": "call",
+       "service": "video"
+      }
+     }
+    },
+    {
+     "id": "i72",
+     "title": "Photo and video shoot",
+     "badge": "",
+     "image": "",
+     "priceLabel": "Starting at",
+     "price": "₹7,999",
+     "old": "",
+     "unit": "a half day",
+     "features": "Up to 4 hours in Delhi NCR\nShot list and direction\n2 finished reels\n10 edited photos",
+     "whyLabel": "Why this price?",
+     "why": "Covers the shoot and the editing. Studio, models and travel are extra.",
+     "cat": "video",
+     "service": "video",
+     "color": "sun",
+     "text2": "fur",
+     "btn2": {
+      "label": "Book a call first",
+      "a": {
+       "t": "call",
+       "service": "video"
+      }
+     }
+    },
+    {
+     "id": "i73",
+     "title": "Graphic design pack",
+     "badge": "",
+     "image": "",
+     "priceLabel": "Starting at",
+     "price": "₹2,499",
+     "old": "",
+     "unit": "",
+     "features": "5 posts, ads or banners\nSized for Instagram and WhatsApp\n2 rounds of changes\nReady-to-post files",
+     "whyLabel": "Why this price?",
+     "why": "About ₹500 a design. Making them as one set saves time.",
+     "cat": "design",
+     "service": "graphic",
+     "color": "lilac",
+     "text2": "fur",
+     "btn2": {
+      "label": "Book a call first",
+      "a": {
+       "t": "call",
+       "service": "graphic"
+      }
+     }
+    },
+    {
+     "id": "i74",
+     "title": "Logo and brand kit",
+     "badge": "",
+     "image": "",
+     "priceLabel": "Starting at",
+     "price": "₹6,999",
+     "old": "",
+     "unit": "",
+     "features": "3 logo directions to choose from\nColours and fonts\nProfile picture and post style\nPrint and screen files",
+     "whyLabel": "Why this price?",
+     "why": "Most of the cost is thinking. You use the result for years.",
+     "cat": "design",
+     "service": "graphic",
+     "color": "lilac",
+     "text2": "fur",
+     "btn2": {
+      "label": "Book a call first",
+      "a": {
+       "t": "call",
+       "service": "graphic"
+      }
+     }
+    },
+    {
+     "id": "i75",
+     "title": "Business website",
+     "badge": "",
+     "image": "",
+     "priceLabel": "Starting at",
+     "price": "₹14,999",
+     "old": "",
+     "unit": "",
+     "features": "Up to 5 pages, designed and coded\nEnquiry form and WhatsApp button\nSet up to be found on Google\nDomain connected and put live",
+     "whyLabel": "Why this price?",
+     "why": "Design and code are both included. Domain and hosting are billed at cost.",
+     "cat": "web",
+     "service": "dev",
+     "color": "leaf",
+     "text2": "fur",
+     "btn2": {
+      "label": "Book a call first",
+      "a": {
+       "t": "call",
+       "service": "dev"
+      }
+     }
+    },
+    {
+     "id": "i76",
+     "title": "Online store",
+     "badge": "",
+     "image": "",
+     "priceLabel": "Starting at",
+     "price": "₹24,999",
+     "old": "",
+     "unit": "",
+     "features": "Shopify store with up to 25 products\nPayments and delivery set up\nLaunch banners and offers\nOne training call for your team",
+     "whyLabel": "Why this price?",
+     "why": "Every product, payment and delivery rule is tested. Shopify fees are separate.",
+     "cat": "web",
+     "service": "ecom",
+     "color": "leaf",
+     "text2": "fur",
+     "btn2": {
+      "label": "Book a call first",
+      "a": {
+       "t": "call",
+       "service": "ecom"
+      }
+     }
+    },
+    {
+     "id": "i77",
+     "title": "App or website design",
+     "badge": "",
+     "image": "",
+     "priceLabel": "Starting at",
+     "price": "₹9,999",
+     "old": "",
+     "unit": "",
+     "features": "Up to 8 screens in Figma\nUser flow first\nClickable prototype\nFiles a developer can build from",
+     "whyLabel": "Why this price?",
+     "why": "Finding problems in a prototype costs far less than fixing code.",
+     "cat": "design",
+     "service": "uiux",
+     "color": "lilac",
+     "text2": "fur",
+     "btn2": {
+      "label": "Book a call first",
+      "a": {
+       "t": "call",
+       "service": "uiux"
+      }
+     }
+    },
+    {
+     "id": "i78",
+     "title": "App development",
+     "badge": "",
+     "image": "",
+     "priceLabel": "Starting at",
+     "price": "₹59,999",
+     "old": "",
+     "unit": "",
+     "features": "Android app, up to 8 screens\nDesign and code\nLogin, forms and notifications\nHelp with the Play Store listing",
+     "whyLabel": "Why this price?",
+     "why": "An app needs design, code and testing on many phones. Store fees are separate.",
+     "cat": "app",
+     "service": "app",
+     "color": "sky",
+     "text2": "fur",
+     "btn2": {
+      "label": "Book a call first",
+      "a": {
+       "t": "call",
+       "service": "app"
+      }
+     }
+    },
+    {
+     "id": "i79",
+     "title": "Mix your own",
+     "text": "Need a shoot, a website and three months of posts together? Tell us and we price it as one job.",
+     "cat": "",
+     "service": "",
+     "color": "red",
+     "text2": "white",
+     "btn": {
+      "own": true,
+      "label": "Build my package",
+      "a": {
+       "t": "enquiry"
+      },
+      "look": "white"
+     },
+     "btn2": {
+      "label": "",
+      "a": {
+       "t": "none"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "services",
+   "type": "services",
+   "name": "Services",
+   "title": "Everything we do",
+   "bg": "red",
+   "color": "white",
+   "items": [
+    {
+     "id": "i80",
+     "title": "Social media handling",
+     "text": "Monthly calendar, posts, reels, captions, publishing and a report you can read in five minutes.",
+     "image": "assets/work/vardhman.webp",
+     "fit": "cover",
+     "btn1": {
+      "label": "Get a quote",
+      "a": {
+       "t": "enquiry",
+       "service": "social"
+      },
+      "look": "white"
+     },
+     "btn2": {
+      "label": "Book a call",
+      "a": {
+       "t": "call",
+       "service": "social"
+      },
+      "look": "line"
+     }
+    },
+    {
+     "id": "i81",
+     "title": "Marketing and campaigns",
+     "text": "Launches, events and festive sales. Strategy, creatives, Meta ads and tracking in one plan.",
+     "image": "assets/work/camp-7.webp",
+     "fit": "cover",
+     "btn1": {
+      "label": "Get a quote",
+      "a": {
+       "t": "enquiry",
+       "service": "marketing"
+      },
+      "look": "white"
+     },
+     "btn2": {
+      "label": "Book a call",
+      "a": {
+       "t": "call",
+       "service": "marketing"
+      },
+      "look": "line"
+     }
+    },
+    {
+     "id": "i82",
+     "title": "Graphic design and branding",
+     "text": "Logos, brand kits, packaging, banners and marketplace listings, ready for print and screen.",
+     "image": "assets/work/pack-5.webp",
+     "fit": "contain",
+     "btn1": {
+      "label": "Get a quote",
+      "a": {
+       "t": "enquiry",
+       "service": "graphic"
+      },
+      "look": "white"
+     },
+     "btn2": {
+      "label": "Book a call",
+      "a": {
+       "t": "call",
+       "service": "graphic"
+      },
+      "look": "line"
+     }
+    },
+    {
+     "id": "i83",
+     "title": "Video editing and reels",
+     "text": "Shoot direction, cuts, sound, captions and motion graphics for Instagram and YouTube.",
+     "image": "assets/work/film-2.webp",
+     "fit": "cover",
+     "btn1": {
+      "label": "Get a quote",
+      "a": {
+       "t": "enquiry",
+       "service": "video"
+      },
+      "look": "white"
+     },
+     "btn2": {
+      "label": "Book a call",
+      "a": {
+       "t": "call",
+       "service": "video"
+      },
+      "look": "line"
+     }
+    },
+    {
+     "id": "i84",
+     "title": "Web designing",
+     "text": "Pages planned around what your customer needs to see first, on phone and desktop.",
+     "image": "assets/work/duratim-mobile.webp",
+     "fit": "cover",
+     "btn1": {
+      "label": "Get a quote",
+      "a": {
+       "t": "enquiry",
+       "service": "web"
+      },
+      "look": "white"
+     },
+     "btn2": {
+      "label": "Book a call",
+      "a": {
+       "t": "call",
+       "service": "web"
+      },
+      "look": "line"
+     }
+    },
+    {
+     "id": "i85",
+     "title": "UI and UX design",
+     "text": "User flows, clickable prototypes and design systems in Figma that developers can build from.",
+     "image": "assets/work/bibox.webp",
+     "fit": "contain",
+     "btn1": {
+      "label": "Get a quote",
+      "a": {
+       "t": "enquiry",
+       "service": "uiux"
+      },
+      "look": "white"
+     },
+     "btn2": {
+      "label": "Book a call",
+      "a": {
+       "t": "call",
+       "service": "uiux"
+      },
+      "look": "line"
+     }
+    },
+    {
+     "id": "i86",
+     "title": "Web development, end to end",
+     "text": "Design, code, forms, domain and launch. Then we keep it running.",
+     "image": "assets/work/frendo-page.webp",
+     "fit": "cover",
+     "btn1": {
+      "label": "Get a quote",
+      "a": {
+       "t": "enquiry",
+       "service": "dev"
+      },
+      "look": "white"
+     },
+     "btn2": {
+      "label": "Book a call",
+      "a": {
+       "t": "call",
+       "service": "dev"
+      },
+      "look": "line"
+     }
+    },
+    {
+     "id": "i87",
+     "title": "E-commerce store handling",
+     "text": "Shopify setup, product pages, banners, offers and day-to-day store updates.",
+     "image": "assets/work/daadis.webp",
+     "fit": "cover",
+     "btn1": {
+      "label": "Get a quote",
+      "a": {
+       "t": "enquiry",
+       "service": "ecom"
+      },
+      "look": "white"
+     },
+     "btn2": {
+      "label": "Book a call",
+      "a": {
+       "t": "call",
+       "service": "ecom"
+      },
+      "look": "line"
+     }
+    },
+    {
+     "id": "i88",
+     "title": "App development",
+     "text": "Android and iPhone apps, from the first screen design to the store build.",
+     "image": "assets/work/app-coins.webp",
+     "fit": "cover",
+     "btn1": {
+      "label": "Get a quote",
+      "a": {
+       "t": "enquiry",
+       "service": "app"
+      },
+      "look": "white"
+     },
+     "btn2": {
+      "label": "Book a call",
+      "a": {
+       "t": "call",
+       "service": "app"
+      },
+      "look": "line"
+     }
+    }
+   ]
+  },
+  {
+   "id": "process",
+   "type": "process",
+   "name": "How we work",
+   "title": "How it goes, start to tail",
+   "items": [
+    {
+     "id": "i89",
+     "title": "Tell us",
+     "text": "Send the form or book a call. Tell us what you sell and what is not working."
+    },
+    {
+     "id": "i90",
+     "title": "Get a plan and a price",
+     "text": "You receive the scope, the dates and one clear quote in writing."
+    },
+    {
+     "id": "i91",
+     "title": "See the first look",
+     "text": "A design, a content calendar or a clickable prototype, before we build everything."
+    },
+    {
+     "id": "i92",
+     "title": "Watch it get made",
+     "text": "You get updates as we go, and you comment on the real thing."
+    },
+    {
+     "id": "i93",
+     "title": "Go live",
+     "text": "We publish, test on real phones and hand over every file and login."
+    },
+    {
+     "id": "i94",
+     "title": "Keep growing",
+     "text": "Monthly reports, fresh content and fixes, for as long as you need us."
+    }
+   ]
+  },
+  {
+   "id": "about",
+   "type": "about",
+   "name": "About",
+   "title": "Two people. The whole job.",
+   "lead": "Laal (लाल) is Hindi for red. This is who answers when you write to us.",
+   "bg": "blush",
+   "merge": true,
+   "note": "Together since 2026",
+   "items": [
+    {
+     "id": "i95",
+     "name": "Mohit",
+     "role": "Design, websites and apps",
+     "text": "Builds the thing and makes it look worth buying. 550+ creatives and six websites live.",
+     "color": "pink",
+     "image": "",
+     "btn": {
+      "label": "WhatsApp Mohit",
+      "a": {
+       "t": "whatsapp",
+       "person": "mohit",
+       "msg": "Hi Mohit, I found Laal Panda online."
+      }
+     }
+    },
+    {
+     "id": "i96",
+     "name": "Tanak",
+     "role": "Marketing, social media and film",
+     "text": "Takes a campaign from idea to finished film. Award winner at the Troupe International Film Festival.",
+     "color": "sun",
+     "image": "",
+     "btn": {
+      "label": "WhatsApp Tanak",
+      "a": {
+       "t": "whatsapp",
+       "person": "tanak",
+       "msg": "Hi Tanak, I found Laal Panda online."
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "faq",
+   "type": "faq",
+   "name": "Questions",
+   "title": "Questions people ask first",
+   "items": [
+    {
+     "id": "i97",
+     "q": "What does it cost?",
+     "a": "Reel editing starts at ₹999, social media handling at ₹4,999 a month, a business website at ₹14,999 and an app at ₹59,999. All starting prices are in the packages section. You get a written quote before any work starts."
+    },
+    {
+     "id": "i98",
+     "q": "How long will it take?",
+     "a": "A set of posts is quicker than a store, and a store is quicker than an app. We put real dates in your quote."
+    },
+    {
+     "id": "i99",
+     "q": "Can I hire you for just one thing?",
+     "a": "Yes. One reel, one landing page or one logo is fine. You can also hand over everything."
+    },
+    {
+     "id": "i100",
+     "q": "Who will I be talking to?",
+     "a": "Tanak for social media and marketing. Mohit for design, websites and apps. There is no account manager in between."
+    },
+    {
+     "id": "i101",
+     "q": "Do I approve posts before they go live?",
+     "a": "Yes. You see the month’s calendar and the creatives first. Nothing is published without your okay."
+    },
+    {
+     "id": "i102",
+     "q": "Do you run ads too?",
+     "a": "Yes. We make the ad creatives and run Meta campaigns. The ad budget is paid by you directly to the platform."
+    },
+    {
+     "id": "i103",
+     "q": "I already have a website. Can you fix it?",
+     "a": "Send us the link in the form. We look at it and tell you if it needs a repair or a rebuild."
+    },
+    {
+     "id": "i104",
+     "q": "Can you manage my Shopify store?",
+     "a": "Yes. Product pages, banners, offers and day-to-day updates. We already do this for a live food brand."
+    },
+    {
+     "id": "i105",
+     "q": "Will I own the files and logins?",
+     "a": "Yes. Designs, code, domain and accounts are handed over to you."
+    },
+    {
+     "id": "i106",
+     "q": "What do you need from me to start?",
+     "a": "Your logo if you have one, a few photos, links to pages you like, and one person who can say yes."
+    },
+    {
+     "id": "i107",
+     "q": "Do you work with clients outside Delhi NCR?",
+     "a": "Yes. We are in Delhi and Noida, and we work over calls and WhatsApp with clients anywhere."
+    }
+   ]
+  },
+  {
+   "id": "contact",
+   "type": "contact",
+   "name": "Contact and booking",
+   "title": "Tell the panda",
+   "lead": "Two minutes here saves a week of back and forth.",
+   "bg": "red",
+   "color": "white",
+   "face": true,
+   "people": true,
+   "tab1": "Send an enquiry",
+   "tab2": "Book a call",
+   "callOn": true,
+   "lNeed": "What do you need?",
+   "lBudget": "Your budget for each",
+   "lWhen": "When do you want it?",
+   "when": "As soon as possible\nWithin a month\nIn one to three months\nJust exploring",
+   "lName": "Your name",
+   "lBusiness": "Business name",
+   "lPhone": "Phone or WhatsApp",
+   "lEmail": "Email",
+   "lMsg": "Tell us about the work",
+   "pMsg": "What you sell, links you like, what is not working",
+   "wa": true,
+   "mail": true,
+   "direct": false,
+   "sendSave": "Send enquiry",
+   "send1": "Send on WhatsApp",
+   "send2": "Send by email",
+   "note1": "Opens with your details filled in. Press send there and it reaches {name}.",
+   "lAbout": "What is the call about?",
+   "lDay": "Pick a day",
+   "lTime": "Pick a time (India)",
+   "call1": "Request on WhatsApp",
+   "call2": "Request by email",
+   "note2": "You will talk to {name}. The slot is fixed once we reply.",
+   "slots": "10:30 am\n12:00 pm\n2:00 pm\n3:30 pm\n5:00 pm\n6:30 pm\n8:00 pm",
+   "days": 10,
+   "offDays": [
+    0
+   ]
+  }
+ ],
+ "footer": {
+  "text": "Laal Panda, Delhi NCR",
+  "links": [
+   {
+    "id": "n117",
+    "label": "Packages",
+    "a": {
+     "t": "section",
+     "to": "packages"
+    }
+   },
+   {
+    "id": "n118",
+    "label": "Services",
+    "a": {
+     "t": "section",
+     "to": "services"
+    }
+   },
+   {
+    "id": "n119",
+    "label": "FAQ",
+    "a": {
+     "t": "section",
+     "to": "faq"
+    }
+   },
+   {
+    "id": "n120",
+    "label": "Book a call",
+    "a": {
+     "t": "call"
+    }
+   },
+   {
+    "id": "n121",
+    "label": "Back to top",
+    "a": {
+     "t": "section",
+     "to": "top"
+    }
+   }
+  ],
+  "credit": "Work shown was made by Mohit and Tanak for clients, employers and personal projects before and alongside Laal Panda.",
+  "bg": "red",
+  "color": "white",
+  "logo": true
+ },
+ "whatsapp": {
+  "on": true,
+  "auto": true,
+  "delay": 9,
+  "title": "Hi! What do you need?",
+  "text": "Tap one and WhatsApp opens.",
+  "label": "WhatsApp us",
+  "options": [
+   {
+    "id": "i122",
+    "label": "Social media",
+    "person": "tanak",
+    "msg": "Hi Laal Panda, I need help with social media."
+   },
+   {
+    "id": "i123",
+    "label": "A website",
+    "person": "mohit",
+    "msg": "Hi Laal Panda, I need help with a website."
+   },
+   {
+    "id": "i124",
+    "label": "An app",
+    "person": "mohit",
+    "msg": "Hi Laal Panda, I need help with an app."
+   },
+   {
+    "id": "i125",
+    "label": "Reels or a shoot",
+    "person": "tanak",
+    "msg": "Hi Laal Panda, I need help with reels or a shoot."
+   },
+   {
+    "id": "i126",
+    "label": "Design",
+    "person": "mohit",
+    "msg": "Hi Laal Panda, I need help with design."
+   },
+   {
+    "id": "i127",
+    "label": "Something else",
+    "person": "mohit",
+    "msg": "Hi Laal Panda, I need help with something."
+   }
+  ],
+  "callOn": true,
+  "call": {
+   "label": "Book a call",
+   "a": {
+    "t": "call"
+   }
+  }
+ },
+ "stats": {
+  "url": "",
+  "key": ""
+ },
+ "styles": {},
+ "media": {
+  "assets/work/arohance-app.webp": [
+   1100,
+   712
+  ],
+  "assets/work/frendo-mobile.webp": [
+   420,
+   2692
+  ],
+  "assets/work/daadis-reel.webp": [
+   1000,
+   562
+  ],
+  "assets/work/verbattle.webp": [
+   1000,
+   388
+  ],
+  "assets/work/camp-10.webp": [
+   640,
+   640
+  ],
+  "assets/work/pack-5.webp": [
+   460,
+   460
+  ],
+  "assets/work/pack-3.webp": [
+   460,
+   460
+  ],
+  "assets/work/karats.webp": [
+   1000,
+   500
+  ],
+  "assets/work/kvr.webp": [
+   1200,
+   699
+  ],
+  "assets/work/rosier.webp": [
+   1200,
+   749
+  ],
+  "assets/work/pack-1.webp": [
+   460,
+   460
+  ],
+  "assets/work/syn.webp": [
+   1100,
+   621
+  ],
+  "assets/work/akshay.webp": [
+   1000,
+   374
+  ],
+  "assets/work/bibox.webp": [
+   906,
+   631
+  ],
+  "assets/work/film-3.webp": [
+   620,
+   1102
+  ],
+  "assets/work/camp-7.webp": [
+   640,
+   640
+  ],
+  "assets/work/camp-5.webp": [
+   640,
+   640
+  ],
+  "assets/work/banner-atta.webp": [
+   1000,
+   271
+  ],
+  "assets/work/film-1.webp": [
+   620,
+   1102
+  ],
+  "assets/work/render-3d.webp": [
+   900,
+   900
+  ],
+  "assets/work/duratim-page.webp": [
+   1100,
+   4469
+  ],
+  "assets/work/gaming.webp": [
+   1100,
+   632
+  ],
+  "assets/work/yudu.webp": [
+   1200,
+   597
+  ],
+  "assets/work/cinelad.webp": [
+   1200,
+   749
+  ],
+  "assets/work/film-2.webp": [
+   620,
+   1102
+  ],
+  "assets/work/daadis.webp": [
+   1200,
+   622
+  ],
+  "assets/work/duratim-mobile.webp": [
+   420,
+   2692
+  ],
+  "assets/work/camp-3.webp": [
+   640,
+   640
+  ],
+  "assets/work/film-4.webp": [
+   620,
+   1102
+  ],
+  "assets/work/app-benefits-club.webp": [
+   520,
+   1125
+  ],
+  "assets/work/app-coins.webp": [
+   520,
+   1125
+  ],
+  "assets/work/adrija.webp": [
+   1000,
+   562
+  ],
+  "assets/work/pack-6.webp": [
+   460,
+   460
+  ],
+  "assets/work/caroal.webp": [
+   1100,
+   680
+  ],
+  "assets/work/pack-4.webp": [
+   460,
+   460
+  ],
+  "assets/work/app-home.webp": [
+   520,
+   1125
+  ],
+  "assets/work/app-product.webp": [
+   520,
+   1125
+  ],
+  "assets/work/arohance.webp": [
+   1000,
+   562
+  ],
+  "assets/work/vardhman.webp": [
+   1000,
+   562
+  ],
+  "assets/work/camp-9.webp": [
+   640,
+   640
+  ],
+  "assets/work/frendo-page.webp": [
+   1100,
+   4469
+  ],
+  "assets/work/stories.webp": [
+   1000,
+   562
+  ]
+ }
+}
